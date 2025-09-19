@@ -1,0 +1,4 @@
+name = "QuickTemplate"
+grammar = "qtpl"
+path_suffixes = ["qtpl"]
+line_comments = ["// "]

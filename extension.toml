@@ -1,0 +1,11 @@
+id = "qtpl"
+name = "quicktemplate"
+version = "0.0.2"
+schema_version = 1
+authors = ["scbizu@gmail.com"]
+description = "valyala quicktemplate extension"
+repository = "https://github.com/ezbuy/quicktemplate-zed"
+
+[grammars.qtpl]
+repository = "https://github.com/ezbuy/tree-sitter-qtpl"
+rev = "49ab07b946fdc1b0b6e5be9158bef8b611c1b194"
